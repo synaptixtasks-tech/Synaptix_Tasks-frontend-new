@@ -44,7 +44,7 @@
     <footer class="allfoot">
       <p class="welcome-footer animate-on-load" style="margin-top: 50px; transition-delay: 0.9s">Synaptix © 2026</p>
       <p class="welcome-footer animate-on-load" style="transition-delay: 0.95s">
-        Created by <a href="https://linktr.ee/mxzy1" target="_blank">mxzy</a> &
+        Created by <a href="https://mxzy.pages.dev/" target="_blank">mxzydev</a> &
         <a href="https://github.com/xaviq86" target="_blank">xaviq</a>
       </p>
     </footer>
